@@ -7,12 +7,12 @@ as a disaster by another person. I try to organise these changes to
 be easy to cherry pick or even to be mainlined if desirable.
 
 ### Dynamic grid thickness
-The rationale behind this change is the grid marks help me to place 
-elements on the pcb layers evenly. I prefer the grid to be visible
-in most of the combinations of zoom and grid density. Previously the
-grid was rendered always by a dot of single pixel size. This is more
-or less OK on low DPI screens where 1 pixel is well defined (low
-screen resolution and a big screen of 25" and more). However on hi-dpi
+The reason for making this change is that grid marks are important for me
+because they help me to place elements on the pcb layers evenly. I prefer 
+the grid to be visible in most of the combinations of zoom and grid density. 
+Previously the grid was always rendered by a dot of a single pixel size. 
+That is more or less OK on low DPI screens where 1 pixel is well defined 
+(low screen resolution and a big screen of 25" and more). However on hi-dpi
 screen (4k resolution, and smaller screen size ~ 15") the single grid
 dot is practically invisible. This change dynamically modifies the
 grid dot size between 1 to 4 pixels based on the density of the grid.
@@ -29,7 +29,7 @@ of placed elements (lines, vias etc.) is improved.
 ![cross-hair elements](https://github.com/ole00/geda_pcb_ui_tweaks/blob/ole-20200711-top_toolbar/fork_info/cross_diff.png)
 
 ### Toggle polygon visibility
-Polygons are important to define copper island areas for various purposes and reasons.
+Polygons are important to define copper island areas for various purposes.
 I found that having them visible in the editor cluttered the design for me and 
 some operations were harder to do, for example selecting and moving track lines
 instead moved the underlying polygon etc. I coped with it by shuffling polygons
