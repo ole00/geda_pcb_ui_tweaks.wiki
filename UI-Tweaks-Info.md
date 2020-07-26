@@ -46,7 +46,11 @@ for example 'G' and 'Shift + G' to change grid size is particularly unusable for
 change adds a toolbar on the top of the screen and fill it with buttons for some of the
 functions I find useful: grid size change, polygon toggling, pin and text size change. The 
 contents of the toolbar is currently hard-coded, ideally the user should be able to populate
-the toolbar with the icons/functions (s)he uses the most. Let's leave that for another change. 
+the toolbar with the icons/functions (s)he uses the most. Let's leave that for another change.
+
+Update 2020/07/26 : The toolbar was updated to better support alternative screen modes. It is also
+disabled by default, so you have to enable it in the Settings dialog (on the first page
+under "Enables" group) if you want to use it.
 
 ![top toolbar](https://github.com/ole00/geda_pcb_ui_tweaks/blob/ole-20200711-top_toolbar/fork_info/top_toolbar.png)  
 
