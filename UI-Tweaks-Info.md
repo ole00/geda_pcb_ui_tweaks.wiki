@@ -54,4 +54,11 @@ under "Enables" group) if you want to use it.
 
 ![top toolbar](https://github.com/ole00/geda_pcb_ui_tweaks/blob/ole-20200711-top_toolbar/fork_info/top_toolbar.png)  
 
+### Save selection as footprint
+For me, the footprint creation in PCB was overly complicated. I do not do my footprints
+often and when I do make them I find I forgot all the steps required. So, I've added
+a new option to save a footprint from a selection. Basically to create a footprint
+you can now draw the footprint in PCB (use regular line instead of a pad, and via instead of a pin) 
+then select all items with a mouse and use "Select->Save selection as footprint" menu option.
 
+![save footprint](https://github.com/ole00/geda_pcb_ui_tweaks/blob/ole-20200711-top_toolbar/fork_info/save_selection_as_footprint.png)  
